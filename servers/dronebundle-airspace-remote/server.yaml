@@ -1,0 +1,19 @@
+name: dronebundle-airspace-remote
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: travel
+  tags:
+    - drones
+    - airspace
+    - aviation
+    - maps
+    - remote
+about:
+  title: DroneBundle Airspace
+  description: Can I fly my drone here? Free airspace check with no sign-in. Returns the verdict, altitude limit, no-fly zones, LAANC, TFRs and nearby airports for the US, UK, Japan, Taiwan, Australia, New Zealand and 21 European countries.
+  icon: https://www.google.com/s2/favicons?domain=dronebundle.com&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://api.dronebundle.com/v1/airspace/mcp
